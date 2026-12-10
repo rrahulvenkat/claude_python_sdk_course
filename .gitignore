@@ -16,3 +16,6 @@ llm_calls.jsonl
 
 # Editor tooling
 .github/modernize/
+
+# Course notes (kept local)
+*.pdf
