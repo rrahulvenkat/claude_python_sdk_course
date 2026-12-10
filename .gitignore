@@ -1,0 +1,19 @@
+.env
+.venv/
+README.md
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Created when the scripts run
+# ledger.db: sample database from ledger_agent.py
+ledger.db
+# llm_calls.jsonl: call log from production_kit.py
+llm_calls.jsonl
+
+# Editor tooling
+.github/modernize/
