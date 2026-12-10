@@ -1,6 +1,5 @@
 .env
 .venv/
-README.md
 
 # Python bytecode
 __pycache__/
