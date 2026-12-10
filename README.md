@@ -7,19 +7,18 @@ ledgers, budgets, variances and policies.
 
 ## Course map
 
-| Phase | Notes | Demos | Build project |
-| --- | --- | --- | --- |
-| 0. Start Here: index, coverage map, cheat sheet | [00-start-here.pdf](notes/00-start-here.pdf) | `extras_examples.py` | — |
-| 1. Core Messages API | [01-core-messages-api.pdf](notes/01-core-messages-api.pdf) | `phase1_examples.py` | `chatbot.py` |
-| 2. Tool Use | [02-tool-use.pdf](notes/02-tool-use.pdf) | `phase2_examples.py` | `ledger_agent.py` |
-| 3. Production Features | [03-production-features.pdf](notes/03-production-features.pdf) | `phase3_examples.py` | `variance_commentary.py` |
-| 4. Agent Patterns | [04-agent-patterns.pdf](notes/04-agent-patterns.pdf) | `phase4_patterns.py` | `research_agent.py` |
-| 5. Claude Agent SDK | [05-claude-agent-sdk.pdf](notes/05-claude-agent-sdk.pdf) | `phase5_agent_sdk.py` | `ledger_agent_sdk.py` |
-| 6. Shipping to Production | [06-shipping-to-production.pdf](notes/06-shipping-to-production.pdf) | `production_kit.py` | `eval_ledger_agent.py` |
+| Phase | Demos | Build project |
+| --- | --- | --- |
+| 0. Start Here: index, coverage map, cheat sheet | `extras_examples.py` | — |
+| 1. Core Messages API | `phase1_examples.py` | `chatbot.py` |
+| 2. Tool Use | `phase2_examples.py` | `ledger_agent.py` |
+| 3. Production Features | `phase3_examples.py` | `variance_commentary.py` |
+| 4. Agent Patterns | `phase4_patterns.py` | `research_agent.py` |
+| 5. Claude Agent SDK | `phase5_agent_sdk.py` | `ledger_agent_sdk.py` |
+| 6. Shipping to Production | `production_kit.py` | `eval_ledger_agent.py` |
 
-All the notes in one file: [claude-python-sdk-course-notes.pdf](claude-python-sdk-course-notes.pdf).
-Links to the original Claude docs are in [NOTES.md](NOTES.md). Those links are private
-to the account that owns the docs.
+The course notes are Claude docs, linked from [NOTES.md](NOTES.md). Those links are
+private to the account that owns the docs.
 
 ## Setup
 
@@ -226,8 +225,6 @@ agentic loop, beta).
 .
 ├── README.md
 ├── NOTES.md                             links to the course notes
-├── claude-python-sdk-course-notes.pdf   all notes in one PDF
-├── notes/                               one PDF per phase
 ├── requirements.txt
 ├── phase1_examples.py … phase5_agent_sdk.py
 ├── chatbot.py, ledger_agent.py, variance_commentary.py,
